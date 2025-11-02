@@ -1,0 +1,27 @@
+===========================================
+CORRIGIR REMOTE ORIGIN
+===========================================
+
+O erro "remote origin already exists" significa que você já adicionou
+um remote anteriormente. Vamos corrigir isso.
+
+Execute estes comandos:
+
+1. VERIFICAR O REMOTE ATUAL:
+   git remote -v
+
+2. REMOVER O REMOTE ANTIGO:
+   git remote remove origin
+
+3. ADICIONAR O REMOTE CORRETO:
+   git remote add origin https://github.com/Jozacolab/meuprojeto.git
+
+4. VERIFICAR SE FICOU CORRETO:
+   git remote -v
+
+5. ENVIAR PARA O GITHUB:
+   git branch -M main
+   git push -u origin main
+
+===========================================
+

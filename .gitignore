@@ -1,0 +1,73 @@
+# Compiled class files
+*.class
+build/
+bin/
+target/
+out/
+
+# Eclipse
+.metadata/
+.classpath
+.project
+.settings/
+*.launch
+*.pydevproject
+
+# IntelliJ IDEA
+.idea/
+*.iml
+*.iws
+*.ipr
+
+# NetBeans
+nbproject/
+nbbuild/
+dist/
+nbdist/
+.nb-gradle/
+
+# VS Code
+.vscode/
+
+# Maven
+.mvn/
+mvnw
+mvnw.cmd
+
+# Gradle
+.gradle/
+gradle/
+gradlew
+gradlew.bat
+
+# Logs
+*.log
+logs/
+
+# Package Files
+*.jar
+*.war
+*.ear
+*.nar
+
+# Virtual Machine
+*.vmoptions
+
+# OS Files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Server deployment
+Servers/
+.metadata/
+
+# Temporary files
+*.tmp
+*.bak
+*.swp
+*~.nib
+
+# Application specific
+*.cache
+
